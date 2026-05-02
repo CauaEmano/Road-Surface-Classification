@@ -1,0 +1,8 @@
+tensorflow>=2.10
+scikit-learn>=1.0
+opencv-python>=4.5
+matplotlib>=3.5
+seaborn>=0.11
+numpy>=1.21
+gdown>=4.6
+jupyter>=1.0

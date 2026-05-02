@@ -1,0 +1,22 @@
+# Dataset (muito grande para o GitHub)
+dataset_processed/
+*.zip
+
+# Modelos treinados (ficam no Drive)
+*.keras
+*.h5
+*.pth
+voxar_artifacts/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
