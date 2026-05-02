@@ -92,7 +92,7 @@ dataset_processed/
 
 ### 2. Executar no Google Colab (recomendado)
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1uPUAtq759K2zXtw63Wtr205ZeR8FRAek)
+[![Open In Colab]([https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1uPUAtq759K2zXtw63Wtr205ZeR8FRAek](https://colab.research.google.com/drive/1Yho4YzSzPm0ceHrAg_oncDZMKWHeUUMZ?usp=sharing))
 
 1. Abra o notebook no Colab
 2. Monte o Google Drive quando solicitado
